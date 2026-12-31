@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>原野寵物｜高雄左營 寵物美容・貓犬SPA・住宿安親・3公里免費接送（提案預覽樣板）</title>
+  <meta name="description" content="原野寵物（高雄市左營區後昌路605號，油廠國小捷運站1號出口步行5分鐘）：貓犬美容SPA洗護、溫馨寵物住宿、日間安親、3公里內免費接送。電話 07-3641303，LINE 預約詢價。" />
+  <meta name="theme-color" content="#EDE6D8" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --rice: #EDE6D8;
+      --rice-2: #E4DCCB;
+      --paper: #F7F3EB;
+      --paper-pure: #FCF9F4;
+      --cocoa: #7E6248;
+      --moss: #3B4A2B;
+      --moss-deep: #26311B;
+      --moss-soft: rgba(59, 74, 43, 0.08);
+      --sand-accent: #C89B68;
+      --ink: #26221C;
+      --ink-2: #595246;
+      --ink-3: #847B6B;
+      --hair: rgba(38, 34, 28, 0.12);
+      --hair-strong: rgba(38, 34, 28, 0.24);
+      --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --serif: "Noto Serif TC", "Songti TC", Georgia, serif;
+      --disp: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 18px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--rice); overflow-x: hidden; }
+    body {
+      font-family: var(--sans);
+      background: var(--rice);
+      color: var(--ink);
+      line-height: 1.75;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 68px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; border: 0; background: none; color: inherit; cursor: pointer; }
+    img { display: block; max-width: 100%; }
+
+    /* ============ 統一單色細線向量圖示系統（Lucide 1.5px Stroke，零 Emoji） ============ */
+    .ico {
+      width: 16px;
+      height: 16px;
+      flex: none;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      vertical-align: -0.18em;
+      pointer-events: none;
+    }
+    .ico-sm { width: 14px; height: 14px; }
+    .ico-lg { width: 18px; height: 18px; }
+
+    /* ============ 頂部提案預覽提示列 ============ */
+    .preview-banner {
+      background: var(--moss-deep);
+      color: rgba(247, 243, 235, 0.9);
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .preview-banner b { color: #E5C193; font-weight: 600; }
+
+    /* ============ 黏性極簡導覽列（去除圓角方塊爪印） ============ */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(237, 230, 216, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hair);
+    }
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px clamp(18px, 4vw, 40px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      line-height: 1;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--ink-2);
+      letter-spacing: 0.08em;
+      padding-left: 12px;
+      border-left: 1px solid var(--hair-strong);
+      display: none;
+    }
+    @media (min-width: 520px) { .brand-sub { display: inline; } }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--ink-2);
+    }
+    @media (min-width: 920px) { .nav-links { display: flex; } }
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .open-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      background: var(--paper);
+      border: 1px solid var(--hair);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-2);
+      white-space: nowrap;
+      letter-spacing: 0.02em;
+    }
+    .open-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #3B7A4B;
+    }
+    .open-dot.is-shut { background: #B5723B; }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 clamp(18px, 4vw, 40px);
+    }
+
+    /* ============ 建築感按鈕系統（去除螢光綠膠囊與廉價光暈） ============ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease);
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--moss-deep);
+      color: var(--paper-pure);
+      border: 1px solid var(--moss-deep);
+    }
+    .btn-primary:hover { background: var(--moss); border-color: var(--moss); }
+
+    .btn-secondary {
+      background: var(--paper);
+      color: var(--ink);
+      border: 1px solid var(--hair-strong);
+    }
+    .btn-secondary:hover {
+      background: var(--paper-pure);
+      border-color: var(--ink);
+    }
+
+    /* 深色區塊專用按鈕 */
+    .btn-light {
+      background: var(--paper-pure);
+      color: var(--moss-deep);
+      border: 1px solid var(--paper-pure);
+    }
+    .btn-light:hover { background: #EAE2D3; border-color: #EAE2D3; }
+
+    .btn-ghost-light {
+      background: rgba(255, 255, 255, 0.05);
+      color: #F4EFE6;
+      border: 1px solid rgba(244, 239, 230, 0.26);
+    }
+    .btn-ghost-light:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(244, 239, 230, 0.55);
+    }
+
+    /* ============ 圖片框架與「暫時 AI 示意圖」極簡標記 ============ */
+    .media-frame {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--rice-2);
+      border: 1px solid var(--hair);
+    }
+    .media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s var(--ease);
+    }
+    .media-frame:hover img { transform: scale(1.03); }
+    .ai-badge {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 5px;
+      background: rgba(28, 25, 21, 0.76);
+      backdrop-filter: blur(6px);
+      color: #F5F0E6;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .ai-badge::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 1px;
+      background: #DFB888;
+    }
+
+    /* ============ 01. HERO 首屏 ============ */
+    .hero {
+      padding: clamp(32px, 5.5vw, 68px) 0 clamp(40px, 6vw, 76px);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(28px, 4.5vw, 56px);
+      align-items: center;
+    }
+    @media (min-width: 960px) {
+      .hero-grid { grid-template-columns: 1.06fr 0.94fr; }
+    }
+
+    /* 雜誌感細線眉標（取代膠囊標籤） */
+    .kicker-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cocoa);
+      margin-bottom: 16px;
+    }
+    .kicker-line::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--cocoa);
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(27px, 3.8vw, 45px);
+      font-weight: 700;
+      line-height: 1.28;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+    .hero h1 .accent-underline {
+      display: inline-block;
+      white-space: nowrap;
+      border-bottom: 2px solid var(--sand-accent);
+      padding-bottom: 2px;
+    }
+    .hero-lead {
+      font-size: clamp(15px, 1.2vw, 16.5px);
+      color: var(--ink-2);
+      max-width: 48ch;
+      margin-bottom: 26px;
+      line-height: 1.82;
+    }
+
+    /* 建築細線數據列（取代三個彩色 Emoji 膠囊） */
+    .hero-specs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--hair-strong);
+      border-bottom: 1px solid var(--hair-strong);
+      padding: 14px 0;
+      margin-bottom: 26px;
+      gap: 12px;
+    }
+    .spec-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-right: 10px;
+      border-right: 1px solid var(--hair);
+    }
+    .spec-cell:last-child { border-right: 0; padding-right: 0; }
+    .spec-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--serif);
+      font-size: clamp(14px, 1.5vw, 17px);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .spec-top .ico { color: var(--moss); width: 15px; height: 15px; }
+    .spec-sub {
+      font-size: 12px;
+      color: var(--ink-2);
+      letter-spacing: 0.02em;
+    }
+
+    /* 單排對齊行動按鈕列（桌機絕不掉第二行孤兒按鈕） */
+    .hero-ctas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .hero-ctas .btn-primary { grid-column: 1 / -1; }
+    @media (min-width: 600px) {
+      .hero-ctas {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 10px;
+      }
+      .hero-ctas .btn-primary { flex: 0 1 auto; }
+    }
+
+    .hero-visual { aspect-ratio: 16 / 10.8; }
+
+    /* ============ 動態細字跑馬紙帶 ============ */
+    .tape-wrap {
+      overflow: hidden;
+      background: var(--moss-deep);
+      color: rgba(247, 243, 235, 0.88);
+      padding: 11px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .tape-track {
+      display: flex;
+      width: max-content;
+      gap: 36px;
+      animation: tape-scroll 34s linear infinite;
+      font-size: 13px;
+      letter-spacing: 0.09em;
+    }
+    .tape-track span {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      white-space: nowrap;
+    }
+    .tape-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--sand-accent);
+      display: inline-block;
+    }
+    @keyframes tape-scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ============ 區塊標題共用 ============ */
+    section.sec { padding: clamp(56px, 8vw, 96px) 0; }
+    section.sec-alt { background: var(--rice-2); }
+    .sec-head { max-width: 780px; margin-bottom: clamp(30px, 4.5vw, 48px); }
+    .sec-kicker {
+      font-family: var(--disp);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--cocoa);
+      margin-bottom: 8px;
+    }
+    .sec-title {
+      font-family: var(--serif);
+      font-size: clamp(24px, 3.3vw, 37px);
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 10px;
+      text-wrap: balance;
+    }
+    .sec-desc { font-size: 15px; color: var(--ink-2); }
+
+    /* ============ 02. 三大核心服務（去除卡片內膠囊海，改雜誌編號排版） ============ */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    @media (min-width: 840px) {
+      .services-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .svc-card {
+      background: var(--paper);
+      border: 1px solid var(--hair);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.25s ease, transform 0.3s var(--ease);
+    }
+    .svc-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--hair-strong);
+    }
+    .svc-photo {
+      aspect-ratio: 16 / 10;
+      border-radius: 0;
+      border: 0;
+      border-bottom: 1px solid var(--hair);
+    }
+    .svc-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .svc-index {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--disp);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: var(--cocoa);
+      margin-bottom: 10px;
+    }
+    .svc-index span:last-child {
+      font-family: var(--sans);
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      color: var(--moss);
+      font-weight: 600;
+    }
+    .svc-body h3 {
+      font-family: var(--serif);
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+    .svc-body p {
+      font-size: 14px;
+      color: var(--ink-2);
+      margin-bottom: 18px;
+      flex: 1;
+    }
+    .svc-meta {
+      padding-top: 13px;
+      border-top: 1px solid var(--hair);
+      font-size: 12.5px;
+      color: var(--ink-2);
+      letter-spacing: 0.02em;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+    }
+    .svc-meta span:not(:last-child)::after {
+      content: "·";
+      margin-left: 8px;
+      color: var(--ink-3);
+    }
+
+    /* ============ 03. 3 公里內免費接送專區（去除橘色膠囊與粉紅圖釘 Emoji） ============ */
+    .shuttle-card {
+      margin-top: 28px;
+      background: var(--paper);
+      border: 1px solid var(--hair-strong);
+      border-radius: var(--radius-lg);
+      padding: clamp(22px, 3.8vw, 38px);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .shuttle-card { grid-template-columns: 1.06fr 0.94fr; }
+    }
+    .shuttle-overline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--moss);
+      margin-bottom: 10px;
+    }
+    .shuttle-card h3 {
+      font-family: var(--serif);
+      font-size: clamp(22px, 2.8vw, 30px);
+      margin-bottom: 12px;
+    }
+    .shuttle-card p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      margin-bottom: 16px;
+    }
+    .shuttle-notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 16px;
+      background: var(--rice);
+      border-left: 2px solid var(--cocoa);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 13px;
+      color: var(--ink-2);
+      margin-bottom: 22px;
+      line-height: 1.65;
+    }
+    .shuttle-notice .ico {
+      color: var(--cocoa);
+      margin-top: 3px;
+    }
+    .shuttle-notice b { color: var(--ink); }
+
+    /* ============ 04. 服務詢價與 10 秒預約選擇器（去除卡通動物/太陽/車子 Emoji 膠囊） ============ */
+    .price-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+    }
+    @media (min-width: 920px) {
+      .price-layout { grid-template-columns: 1.08fr 0.92fr; }
+    }
+    .price-card {
+      background: var(--paper);
+      border: 1px solid var(--hair);
+      border-radius: var(--radius-md);
+      padding: clamp(22px, 3.2vw, 34px);
+    }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--hair);
+    }
+    .price-row:last-of-type { border-bottom: 0; }
+    .price-row strong { display: block; font-size: 15.5px; color: var(--ink); font-weight: 600; }
+    .price-row small { display: block; font-size: 12.5px; color: var(--ink-2); margin-top: 2px; }
+    .quote-tag {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--moss-deep);
+      background: var(--moss-soft);
+      border: 1px solid rgba(59, 74, 43, 0.18);
+      padding: 5px 11px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .quote-tag.is-highlight {
+      background: rgba(200, 155, 104, 0.16);
+      border-color: rgba(126, 98, 72, 0.28);
+      color: #5C4228;
+    }
+
+    /* 建築感分段選擇器（Segmented Controls + 單色細線 SVG） */
+    .booking-helper {
+      background: var(--paper);
+      border: 1px solid var(--hair-strong);
+      border-radius: var(--radius-md);
+      padding: clamp(22px, 3.2vw, 32px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .helper-group { margin-bottom: 14px; }
+    .helper-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--ink-2);
+      margin-bottom: 7px;
+    }
+    .seg-group {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+      gap: 8px;
+    }
+    @media (max-width: 440px) {
+      .seg-group.seg-3 {
+        grid-auto-flow: row;
+        grid-template-columns: 1fr;
+      }
+    }
+    .pick-seg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--hair-strong);
+      background: var(--paper-pure);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-2);
+      transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+    }
+    .pick-seg:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+    .pick-seg.on {
+      background: var(--moss-deep);
+      border-color: var(--moss-deep);
+      color: var(--paper-pure);
+      font-weight: 600;
+    }
+    .line-msg-box {
+      background: var(--rice);
+      border: 1px solid var(--hair);
+      border-left: 2px solid var(--moss);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--ink);
+      line-height: 1.68;
+      margin-top: 4px;
+    }
+    .copy-action-wrap {
+      display: grid;
+      gap: 6px;
+    }
+    .copy-action-wrap .ico-check { display: none; }
+    .copy-action-wrap [data-copied] .ico-copy { display: none; }
+    .copy-action-wrap [data-copied] .ico-check { display: inline; }
+    .copy-status {
+      text-align: center;
+      color: var(--moss);
+      font-size: 12px;
+      min-height: 18px;
+      opacity: 0;
+      transition: opacity 0.18s ease;
+    }
+    .copy-status.is-visible { opacity: 1; }
+
+    /* ============ 05. 常見問題 FAQ ============ */
+    .faq-list { max-width: 860px; display: grid; gap: 10px; }
+    .faq-list details {
+      background: var(--paper);
+      border: 1px solid var(--hair);
+      border-radius: var(--radius-sm);
+      padding: 0 20px;
+    }
+    .faq-list summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 0;
+      font-weight: 600;
+      font-size: 15.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after {
+      content: "+";
+      color: var(--cocoa);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1;
+      transition: transform 0.25s ease;
+    }
+    .faq-list details[open] summary::after { transform: rotate(45deg); }
+    .faq-list p {
+      padding-bottom: 18px;
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.8;
+    }
+
+    /* ============ 06. 到店資訊・電話・LINE・真實 Google 地圖 ============ */
+    .visit-sec {
+      background: var(--moss-deep);
+      color: #F4EFE6;
+      padding: clamp(56px, 8vw, 96px) 0;
+    }
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    @media (min-width: 920px) {
+      .visit-grid { grid-template-columns: 1fr 1.04fr; }
+    }
+    .visit-sec .sec-kicker { color: #DFB888; }
+    .visit-sec .sec-title { color: #FFFFFF; }
+    .info-list { margin: 22px 0 26px; display: grid; gap: 14px; }
+    .info-item {
+      display: grid;
+      grid-template-columns: 84px 1fr;
+      gap: 12px;
+      padding-bottom: 13px;
+      border-bottom: 1px solid rgba(244, 239, 230, 0.13);
+      font-size: 14.5px;
+    }
+    .info-item dt { color: #DFB888; font-weight: 600; font-size: 13.5px; letter-spacing: 0.04em; }
+    .info-item dd { color: rgba(244, 239, 230, 0.92); }
+
+    /* 深色聯絡區三鍵單排對齊（去除螢光綠與卡通話筒/地圖 Emoji） */
+    .visit-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .visit-buttons .btn-light { grid-column: 1 / -1; }
+    @media (min-width: 580px) {
+      .visit-buttons {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 10px;
+      }
+      .visit-buttons .btn { flex: 1 1 auto; }
+    }
+
+    .map-card {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #1D2615;
+      min-height: 340px;
+      display: flex;
+      flex-direction: column;
+    }
+    .map-card iframe {
+      width: 100%;
+      flex: 1;
+      min-height: 310px;
+      border: 0;
+    }
+    .map-bar {
+      padding: 11px 16px;
+      background: rgba(0, 0, 0, 0.28);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      color: rgba(244, 239, 230, 0.86);
+    }
+    .map-bar-addr {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .map-bar a {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: #DFB888;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    footer {
+      background: #1D2615;
+      color: rgba(244, 239, 230, 0.65);
+      padding: 24px 0 30px;
+      font-size: 12px;
+      text-align: center;
+      line-height: 1.85;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    /* ============ 手機底部固定三鍵導流列（全單色細線 SVG，零 Emoji） ============ */
+    .mobile-dock {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 80;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 6px;
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      background: rgba(247, 243, 235, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--hair-strong);
+    }
+    @media (min-width: 768px) { .mobile-dock { display: none; } }
+    .dock-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 42px;
+      padding: 9px 6px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+    }
+    .dock-line { background: var(--moss-deep); color: var(--paper-pure); }
+    .dock-tel { background: var(--paper-pure); color: var(--ink); border: 1px solid var(--hair-strong); }
+    .dock-map { background: var(--rice-2); color: var(--ink); border: 1px solid var(--hair); }
+
+    /* 進場柔和動畫 */
+    .rv { opacity: 0; transform: translateY(16px); transition: opacity 0.65s var(--ease), transform 0.65s var(--ease); }
+    .rv.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .rv { opacity: 1; transform: none; transition: none; }
+      .tape-track { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 內嵌單一 Lucide 24x24 向量圖示庫（stroke-width 統一由 .ico 控制，無外部請求、零 Emoji） -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+      <circle cx="12" cy="10" r="3"/>
+    </symbol>
+    <symbol id="i-navigation" viewBox="0 0 24 24">
+      <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+    </symbol>
+    <symbol id="i-car" viewBox="0 0 24 24">
+      <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+      <circle cx="7" cy="17" r="2"/>
+      <path d="M9 17h6"/>
+      <circle cx="17" cy="17" r="2"/>
+    </symbol>
+    <symbol id="i-train" viewBox="0 0 24 24">
+      <rect width="16" height="16" x="4" y="3" rx="2"/>
+      <path d="M4 11h16"/>
+      <path d="M12 3v8"/>
+      <path d="m8 19-2 3"/>
+      <path d="m18 22-2-3"/>
+      <path d="M8 15h.01"/>
+      <path d="M16 15h.01"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"/>
+      <polyline points="12 6 12 12 16 14"/>
+    </symbol>
+    <symbol id="i-dog" viewBox="0 0 24 24">
+      <path d="M11.25 16.25h1.5L12 17z"/>
+      <path d="M16 14v.5"/>
+      <path d="M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.702 11.702 0 0 0-.493-3.309"/>
+      <path d="M8 14v.5"/>
+      <path d="M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.497 7.497 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5"/>
+    </symbol>
+    <symbol id="i-cat" viewBox="0 0 24 24">
+      <path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z"/>
+      <path d="M8 14v.5"/>
+      <path d="M16 14v.5"/>
+      <path d="M11.25 16.25h1.5L12 17l-.75-.75Z"/>
+    </symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24">
+      <circle cx="6" cy="6" r="3"/>
+      <path d="M8.12 8.12 12 12"/>
+      <path d="M20 4 8.12 15.88"/>
+      <circle cx="6" cy="18" r="3"/>
+      <path d="M14.8 14.8 20 20"/>
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/>
+      <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2"/><path d="M12 20v2"/>
+      <path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/>
+      <path d="M2 12h2"/><path d="M20 12h2"/>
+      <path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+    </symbol>
+    <symbol id="i-store" viewBox="0 0 24 24">
+      <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/>
+      <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+      <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/>
+      <path d="M2 7h20"/>
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M20 6 9 17l-5-5"/>
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 7h10v10"/>
+      <path d="M7 17 17 7"/>
+    </symbol>
+  </svg>
+
+  <!-- 頂部提案預覽橫幅 -->
+  <div class="preview-banner">
+    <b>原野寵物 · 專屬提案預覽樣板</b>｜目前配圖為<b>暫時 AI 示意圖</b>，確認製作後將全數替換為貴店實拍照片與正式價目（未公開 NOINDEX）
+  </div>
+
+  <!-- 導覽列 -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-name">原野寵物</span>
+        <span class="brand-sub">高雄左營 · 美容 SPA · 住宿 · 安親</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主選單">
+        <a href="#services">服務項目</a>
+        <a href="#shuttle">3公里免費接送</a>
+        <a href="#pricing">詢價與預約</a>
+        <a href="#faq">常見問題</a>
+        <a href="#visit">門市地圖</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="open-status" title="門市營業時間 12:00–21:00（每週三公休）">
+          <span class="open-dot" id="openDot"></span>
+          <span id="openLabel">12:00–21:00（週三休）</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ 01. HERO 首屏 ============ -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="kicker-line">YUANYE PET SALON &amp; HOTEL · ZUOYING</div>
+          <h1>把毛孩交給我們，<br />像在自己家一樣<span class="accent-underline">放鬆安心</span></h1>
+          <p class="hero-lead">
+            位於高雄左營後昌路（油廠國小捷運站步行 5 分鐘）。提供溫柔貓犬美容 SPA、乾淨獨立寵物住宿與日間安親，更貼心提供 <b>3 公里內免費專車接送</b>，讓忙碌的毛爸媽省心又放心。
+          </p>
+
+          <!-- 建築細線規格欄（零卡通 Emoji） -->
+          <div class="hero-specs" aria-label="門市核心特色">
+            <div class="spec-cell">
+              <span class="spec-top">
+                <svg class="ico" aria-hidden="true"><use href="#i-star"/></svg>
+                5.0 滿分
+              </span>
+              <span class="spec-sub">Google 在地飼主好評</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-top">
+                <svg class="ico" aria-hidden="true"><use href="#i-car"/></svg>
+                3 公里內
+              </span>
+              <span class="spec-sub">門市周邊免費專車接送</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-top">
+                <svg class="ico" aria-hidden="true"><use href="#i-train"/></svg>
+                步行 5 分鐘
+              </span>
+              <span class="spec-sub">捷運油廠國小站 1 號出口</span>
+            </div>
+          </div>
+
+          <!-- 單排俐落行動按鈕組 -->
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="https://line.me/R/ti/p/@008osftp" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
+              加官方 LINE 預約詢價
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="tel:07-3641303">
+              <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+              07-3641303
+            </a>
+            <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%BE%8C%E6%98%8C%E8%B7%AF605%E8%99%9F+%E5%8E%9F%E9%87%8E%E5%AF%B5%E7%89%A9" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-map-pin"/></svg>
+              Google 導航
+            </a>
+          </div>
+        </div>
+
+        <div class="media-frame hero-visual">
+          <img src="./assets/hero_yuanye_salon.webp" alt="原野寵物美容洗護空間暫時 AI 示意圖" />
+          <span class="ai-badge">暫時 AI 示意圖｜正式版替換店內實拍</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 動態跑馬紙帶 -->
+    <div class="tape-wrap" aria-hidden="true">
+      <div class="tape-track">
+        <span><i class="tape-dot"></i>貓犬美容洗護歡迎詢價</span>
+        <span><i class="tape-dot"></i>寵物住宿・日間安親皆已開放預約</span>
+        <span><i class="tape-dot"></i>左營 3 公里內免費專車接送</span>
+        <span><i class="tape-dot"></i>油廠國小捷運站 1 號出口步行 5 分鐘</span>
+        <span><i class="tape-dot"></i>門市營業時間 12:00–21:00（每週三門市、美容休息）</span>
+        <span><i class="tape-dot"></i>貓犬美容洗護歡迎詢價</span>
+        <span><i class="tape-dot"></i>寵物住宿・日間安親皆已開放預約</span>
+        <span><i class="tape-dot"></i>左營 3 公里內免費專車接送</span>
+        <span><i class="tape-dot"></i>油廠國小捷運站 1 號出口步行 5 分鐘</span>
+        <span><i class="tape-dot"></i>門市營業時間 12:00–21:00（每週三門市、美容休息）</span>
+      </div>
+    </div>
+
+    <!-- ============ 02. 三大核心服務 ============ -->
+    <section class="sec" id="services">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div class="sec-kicker">OUR SERVICES</div>
+          <h2 class="sec-title">從日常洗護到過夜住宿，給毛孩最溫柔的照顧</h2>
+          <p class="sec-desc">不趕工、不強迫，依每隻毛孩的個性與皮膚毛況調整洗護節奏，讓怕生的孩子也能安心享受。</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="svc-card rv">
+            <div class="media-frame svc-photo">
+              <img src="./assets/hero_yuanye_salon.webp" alt="精緻寵物美容與造型修剪暫時 AI 示意圖" />
+              <span class="ai-badge">暫時 AI 示意圖</span>
+            </div>
+            <div class="svc-body">
+              <div class="svc-index">
+                <span>01 / GROOMING</span>
+                <span>歡迎 LINE 詢價</span>
+              </div>
+              <h3>貓犬基礎洗護 &amp; 造型修剪</h3>
+              <p>包含溫和洗沐、清耳、剪指甲、剃腳底毛與肛門腺清潔；造型大修依毛孩骨架與日常好整理度客製修剪。</p>
+              <div class="svc-meta"><span>犬貓洗護</span><span>手剪造型</span><span>局部修剪</span><span>低壓安撫</span></div>
+            </div>
+          </article>
+
+          <article class="svc-card rv">
+            <div class="media-frame svc-photo">
+              <img src="./assets/spa_bath_care.webp" alt="貓犬深層皮毛 SPA 調理暫時 AI 示意圖" />
+              <span class="ai-badge">暫時 AI 示意圖</span>
+            </div>
+            <div class="svc-body">
+              <div class="svc-index">
+                <span>02 / DERMA &amp; COAT SPA</span>
+                <span>皮毛調理專科</span>
+              </div>
+              <h3>深層皮毛 SPA 溫和護理</h3>
+              <p>針對台灣濕熱氣候常見的皮膚敏感、體味或毛髮打結乾燥，提供細緻泡泡溫水浴與深層護毛調理。</p>
+              <div class="svc-meta"><span>微氣泡溫浴</span><span>草本皮毛調理</span><span>蓬鬆護毛</span><span>廢毛清理</span></div>
+            </div>
+          </article>
+
+          <article class="svc-card rv">
+            <div class="media-frame svc-photo">
+              <img src="./assets/hotel_daycare_suites.webp" alt="溫馨寵物住宿與日間安親空間暫時 AI 示意圖" />
+              <span class="ai-badge">暫時 AI 示意圖</span>
+            </div>
+            <div class="svc-body">
+              <div class="svc-index">
+                <span>03 / HOTEL &amp; DAYCARE</span>
+                <span>開放預約中</span>
+              </div>
+              <h3>溫馨寵物住宿 &amp; 日間安親</h3>
+              <p>出差旅遊或上班忙碌時的最佳後盾。乾淨通風的獨立休息空間、定時清潔消毒與日常狀況回報，飼主最安心。</p>
+              <div class="svc-meta"><span>過夜住宿</span><span>日間安親</span><span>獨立空間</span><span>LINE 回報</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 03. 3 公里內免費接送亮點卡 -->
+        <div class="shuttle-card rv" id="shuttle">
+          <div>
+            <div class="shuttle-overline">
+              <svg class="ico" aria-hidden="true"><use href="#i-car"/></svg>
+              <span>FREE SHUTTLE · 左營在地貼心服務</span>
+            </div>
+            <h3>3 公里內免費專車接送</h3>
+            <p>
+              出門上班沒空送過來、雨天騎車載毛孩不方便？原野寵物提供門市周邊 <b>3 公里內免費接送服務</b>，事先於官方 LINE 預約時段與地址，就能輕鬆幫毛孩安排美容或住宿安親。
+            </p>
+            <div class="shuttle-notice">
+              <svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>
+              <div>
+                <b>公休貼心提醒：</b>每週三門市與美容公休（<b>週三無提供安親、接送與美容服務</b>），敬請提前預約其他時段。
+              </div>
+            </div>
+            <a class="btn btn-primary" href="https://line.me/R/ti/p/@008osftp" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
+              LINE 詢問免費接送範圍與時段
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+
+          <div class="media-frame" style="aspect-ratio: 16 / 10.5;">
+            <img src="./assets/shuttle_pickup.webp" alt="3公里內免費寵物專車接送暫時 AI 示意圖" />
+            <span class="ai-badge">暫時 AI 示意圖｜正式版替換接送實拍</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04. 透明詢價說明 & 一鍵 LINE 預約選擇器 ============ -->
+    <section class="sec sec-alt" id="pricing">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div class="sec-kicker">TRANSPARENT INQUIRY</div>
+          <h2 class="sec-title">服務詢價說明 &amp; 快速預約</h2>
+          <p class="sec-desc">每隻毛孩的體型、毛量與個性都不同，我們堅持先了解毛況再透明報價，絕不現場隨意加價。</p>
+        </div>
+
+        <div class="price-layout">
+          <div class="price-card rv">
+            <div class="price-row">
+              <div>
+                <strong>犬貓基礎美容洗護</strong>
+                <small>含基礎清潔護理、吹整梳毛（依品種／體重／毛況分級）</small>
+              </div>
+              <span class="quote-tag">歡迎 LINE 詢價</span>
+            </div>
+            <div class="price-row">
+              <div>
+                <strong>全身造型修剪 &amp; 皮毛 SPA</strong>
+                <small>手剪造型、深層皮毛調理浴、廢毛打結處理</small>
+              </div>
+              <span class="quote-tag">依體型毛況報價</span>
+            </div>
+            <div class="price-row">
+              <div>
+                <strong>溫馨寵物住宿（過夜寄宿）</strong>
+                <small>現已開放預約，連假與週末檔期建議提早卡位</small>
+              </div>
+              <span class="quote-tag">依房型天數報價</span>
+            </div>
+            <div class="price-row">
+              <div>
+                <strong>日間安親照顧</strong>
+                <small>營業時間 12:00–21:00 彈性託顧（週三公休無安親）</small>
+              </div>
+              <span class="quote-tag">開放 LINE 預約</span>
+            </div>
+            <div class="price-row">
+              <div>
+                <strong>門市 3 公里內專車接送</strong>
+                <small>需事先預約排程（每週三公休無接送服務）</small>
+              </div>
+              <span class="quote-tag is-highlight">3 公里內免費</span>
+            </div>
+            <p style="margin-top:16px; font-size:12.5px; color:var(--ink-3);">
+              ※ 提案備註：正式上線版本可依老闆需求放上完整體重分級價目表圖片或明細數字，讓飼主一目了然。
+            </p>
+          </div>
+
+          <!-- 互動預約訊息產生器（全單色細線 SVG 分段按鈕，零卡通 Emoji） -->
+          <div class="booking-helper rv">
+            <div>
+              <h3 style="font-family:var(--serif); font-size:20px; margin-bottom:4px;">10 秒選好需求，直接傳 LINE 詢價</h3>
+              <p style="font-size:13.5px; color:var(--ink-2); margin-bottom:16px;">點選下方項目自動組好詢問內容，複製後點開官方 LINE 即可快速對話：</p>
+
+              <div class="helper-group">
+                <label>01 / 毛孩類型</label>
+                <div class="seg-group" data-group="pet" role="group" aria-label="毛孩類型">
+                  <button type="button" class="pick-seg on" data-val="狗狗" aria-pressed="true">
+                    <svg class="ico ico-sm" aria-hidden="true"><use href="#i-dog"/></svg>
+                    <span>狗狗</span>
+                  </button>
+                  <button type="button" class="pick-seg" data-val="貓咪" aria-pressed="false">
+                    <svg class="ico ico-sm" aria-hidden="true"><use href="#i-cat"/></svg>
+                    <span>貓咪</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="helper-group">
+                <label>02 / 想詢問的服務</label>
+                <div class="seg-group seg-3" data-group="svc" role="group" aria-label="想詢問的服務">
+                  <button type="button" class="pick-seg on" data-val="美容洗護 / SPA" aria-pressed="true">
+                    <svg class="ico ico-sm" aria-hidden="true"><use href="#i-scissors"/></svg>
+                    <span>美容 / SPA</span>
+                  </button>
+                  <button type="button" class="pick-seg" data-val="寵物住宿" aria-pressed="false">
+                    <svg class="ico ico-sm" aria-hidden="true"><use href="#i-home"/></svg>
+                    <span>寵物住宿</span>
+                  </button>
+                  <button type="button" class="pick-seg" data-val="日間安親" aria-pressed="false">
+                    <svg class="ico ico-sm" aria-hidden="true"><use href="#i-sun"/></svg>
+                    <span>日間安親</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="helper-group">
+                <label>03 / 到店與接送方式</label>
+                <div class="seg-group" data-group="ride" role="group" aria-label="到店與接送方式">
+                  <button type="button" class="pick-seg on" data-val="自行帶去門市" aria-pressed="true">
+                    <svg class="ico ico-sm" aria-hidden="true"><use href="#i-store"/></svg>
+                    <span>自行到店</span>
+                  </button>
+                  <button type="button" class="pick-seg" data-val="想預約3公里內免費接送" aria-pressed="false">
+                    <svg class="ico ico-sm" aria-hidden="true"><use href="#i-car"/></svg>
+                    <span>預約免費接送</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="line-msg-box" id="msgPreview">
+                您好！想詢問【狗狗｜美容洗護 / SPA】（自行帶去門市），品種與體重約：＿＿kg，想預約的日期時段：＿＿，謝謝！
+              </div>
+            </div>
+
+            <div class="copy-action-wrap">
+              <button type="button" class="btn btn-primary" id="copyAndLineBtn" style="width:100%;">
+                <svg class="ico ico-sm ico-copy" aria-hidden="true"><use href="#i-copy"/></svg>
+                <svg class="ico ico-sm ico-check" aria-hidden="true"><use href="#i-check"/></svg>
+                <span>複製詢問內容並開啟官方 LINE</span>
+                <svg class="ico ico-sm" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </button>
+              <span id="copyHint" class="copy-status" role="status"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05. 常見問題 FAQ ============ -->
+    <section class="sec" id="faq">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div class="sec-kicker">FREQUENTLY ASKED</div>
+          <h2 class="sec-title">第一次來原野寵物？飼主最常問這幾題</h2>
+        </div>
+
+        <div class="faq-list rv">
+          <details open>
+            <summary>請問門市營業時間與公休日是幾點？</summary>
+            <p>門市營業時間為 <b>12:00 – 21:00</b>；<b>每週三固定公休</b>（週三門市與美容皆休息，無提供安親、接送與美容服務）。</p>
+          </details>
+          <details>
+            <summary>3 公里內免費接送怎麼預約？</summary>
+            <p>請先加入原野寵物官方 LINE（<code>@008osftp</code>）或來電 <code>07-3641303</code>，告知您的大略地址、毛孩品種體重與希望服務日期，我們會為您確認是否在 3 公里免費接送範圍並安排專車時段。</p>
+          </details>
+          <details>
+            <summary>搭捷運或開車去方便嗎？</summary>
+            <p>非常方便。門市位於<b>高雄市左營區後昌路605號</b>，搭乘高雄捷運紅線至<b>「油廠國小站」1 號出口，步行約 5 分鐘</b>即可抵達。</p>
+          </details>
+          <details>
+            <summary>美容或住宿需要先提供什麼資訊詢價？</summary>
+            <p>私訊官方 LINE 時，只要告訴我們毛孩的「品種、目前體重、近期毛況照片（有無打結）」以及「預計美容或入住退房日期」，就能快速為您估算費用與保留時段。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06. 門市資訊 & Google 地圖 & 電話 & LINE ============ -->
+    <section class="visit-sec" id="visit">
+      <div class="wrap visit-grid">
+        <div class="rv">
+          <div class="sec-kicker">VISIT YUANYE PET</div>
+          <h2 class="sec-title">來店路線與聯絡預約</h2>
+          <p style="color:rgba(244,239,230,0.8); font-size:15px;">
+            不論是想先問問美容價格、預約連假住宿，或確認免費接送範圍，點擊下方 LINE 或電話都能直接找到我們。
+          </p>
+
+          <dl class="info-list">
+            <div class="info-item">
+              <dt>門市地址</dt>
+              <dd>高雄市左營區後昌路605號<br /><small style="color:#DFB888;">油廠國小捷運站 1 號出口，步行 5 分鐘</small></dd>
+            </div>
+            <div class="info-item">
+              <dt>聯絡電話</dt>
+              <dd><a href="tel:07-3641303" style="text-decoration:underline; text-underline-offset:3px; font-weight:600;">07-3641303</a>（點擊直接撥號）</dd>
+            </div>
+            <div class="info-item">
+              <dt>官方 LINE</dt>
+              <dd><a href="https://line.me/R/ti/p/@008osftp" target="_blank" rel="noopener" style="color:#DFB888; text-decoration:underline; text-underline-offset:3px; font-weight:600;">@008osftp（點擊加好友預約詢價）</a></dd>
+            </div>
+            <div class="info-item">
+              <dt>營業時間</dt>
+              <dd>12:00 – 21:00<br /><small style="color:#DFB888;">每週三門市、美容休息（週三無安親、接送、美容）</small></dd>
+            </div>
+            <div class="info-item">
+              <dt>接送服務</dt>
+              <dd>3 公里內免費接送（請提前透過 LINE 或電話預約）</dd>
+            </div>
+          </dl>
+
+          <div class="visit-buttons">
+            <a class="btn btn-light" href="https://line.me/R/ti/p/@008osftp" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
+              開啟官方 LINE 諮詢
+            </a>
+            <a class="btn btn-ghost-light" href="tel:07-3641303">
+              <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+              撥打門市電話
+            </a>
+            <a class="btn btn-ghost-light" href="https://www.google.com/maps/dir/?api=1&destination=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%BE%8C%E6%98%8C%E8%B7%AF605%E8%99%9F" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-navigation"/></svg>
+              一鍵開啟導航
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card rv">
+          <iframe
+            title="原野寵物 Google 地圖位置（高雄市左營區後昌路605號）"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%BE%8C%E6%98%8C%E8%B7%AF605%E8%99%9F&t=&z=16&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+          <div class="map-bar">
+            <span class="map-bar-addr">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#i-map-pin"/></svg>
+              高雄市左營區後昌路605號（近油廠國小站1號出口）
+            </span>
+            <a href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%BE%8C%E6%98%8C%E8%B7%AF605%E8%99%9F+%E5%8E%9F%E9%87%8E%E5%AF%B5%E7%89%A9" target="_blank" rel="noopener">
+              Google 地圖開啟
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>原野寵物｜高雄市左營區後昌路605號｜電話：07-3641303｜營業時間：12:00–21:00（每週三公休）</div>
+      <div>特定寵物業許可證字號：（正式上線填入門市許可證字號）</div>
+      <div style="margin-top:6px; color:#DFB888;">【提案預覽樣板 · NOINDEX】本頁配圖為暫時 AI 示意圖，正式上線將全面替換為原野寵物實拍環境與作品照</div>
+    </div>
+  </footer>
+
+  <!-- 手機底部固定三鍵導流列（單色細線向量圖示，零 Emoji） -->
+  <nav class="mobile-dock" aria-label="手機快速聯絡列">
+    <a class="dock-btn dock-line" href="https://line.me/R/ti/p/@008osftp" target="_blank" rel="noopener">
+      <svg class="ico ico-sm" aria-hidden="true"><use href="#i-chat"/></svg>
+      <span>LINE 預約</span>
+    </a>
+    <a class="dock-btn dock-tel" href="tel:07-3641303">
+      <svg class="ico ico-sm" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span>打電話</span>
+    </a>
+    <a class="dock-btn dock-map" href="https://www.google.com/maps/dir/?api=1&destination=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E5%BE%8C%E6%98%8C%E8%B7%AF605%E8%99%9F" target="_blank" rel="noopener">
+      <svg class="ico ico-sm" aria-hidden="true"><use href="#i-navigation"/></svg>
+      <span>導航</span>
+    </a>
+  </nav>
+
+  <script>
+    // 1. 台北時區即時營業狀態判斷（12:00–21:00，每週三公休）
+    (function refreshOpenStatus() {
+      var dot = document.getElementById('openDot');
+      var label = document.getElementById('openLabel');
+      if (!dot || !label) return;
+      try {
+        var tpe = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Taipei' }));
+        var day = tpe.getDay(); // 3 = Wednesday
+        var mins = tpe.getHours() * 60 + tpe.getMinutes();
+        if (day === 3) {
+          dot.classList.add('is-shut');
+          label.textContent = '今日公休（每週三休息）';
+        } else if (mins >= 720 && mins < 1260) {
+          dot.classList.remove('is-shut');
+          label.textContent = '營業中 · 12:00–21:00';
+        } else if (mins < 720) {
+          dot.classList.add('is-shut');
+          label.textContent = '今日 12:00 開門營業';
+        } else {
+          dot.classList.add('is-shut');
+          label.textContent = '今日已打烊 · 明日 12:00 見';
+        }
+      } catch (e) {}
+    })();
+
+    // 2. 10 秒組裝 LINE 詢問訊息小幫手（含無障礙剪貼簿回饋與舊版 fallback）
+    (function initBookingHelper() {
+      var state = { pet: '狗狗', svc: '美容洗護 / SPA', ride: '自行帶去門市' };
+      var box = document.getElementById('msgPreview');
+      var btn = document.getElementById('copyAndLineBtn');
+      var hint = document.getElementById('copyHint');
+      var copyTimer = null;
+      var lastAnnounced = '';
+
+      function renderMsg() {
+        return '您好！想詢問【' + state.pet + '｜' + state.svc + '】（' + state.ride + '），品種與體重約：＿＿kg，想預約的日期時段：＿＿，謝謝！';
+      }
+
+      document.querySelectorAll('.seg-group').forEach(function (grp) {
+        var key = grp.getAttribute('data-group');
+        grp.querySelectorAll('.pick-seg').forEach(function (seg) {
+          seg.addEventListener('click', function () {
+            grp.querySelectorAll('.pick-seg').forEach(function (c) {
+              c.classList.remove('on');
+              c.setAttribute('aria-pressed', 'false');
+            });
+            seg.classList.add('on');
+            seg.setAttribute('aria-pressed', 'true');
+            state[key] = seg.getAttribute('data-val');
+            box.textContent = renderMsg();
+          });
+        });
+      });
+
+      function legacyCopy(text) {
+        var prev = document.activeElement;
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:0;opacity:0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          return document.execCommand('copy');
+        } finally {
+          ta.remove();
+          if (prev && prev.focus) prev.focus({ preventScroll: true });
+        }
+      }
+
+      function announceCopy(ok) {
+        clearTimeout(copyTimer);
+        btn.removeAttribute('data-copied');
+        var msg = ok ? '已複製詢問文字，正在開啟原野寵物官方 LINE…' : '請手動複製上方文字後開啟官方 LINE';
+        if (msg === lastAnnounced) msg += '\u00A0';
+        lastAnnounced = msg;
+        if (ok) btn.setAttribute('data-copied', '');
+        hint.textContent = msg;
+        hint.classList.add('is-visible');
+        copyTimer = setTimeout(function () {
+          btn.removeAttribute('data-copied');
+          hint.classList.remove('is-visible');
+          hint.textContent = '';
+        }, 2800);
+      }
+
+      btn.addEventListener('click', async function () {
+        var text = renderMsg();
+        var copied = false;
+        try {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        } catch (e) {
+          copied = legacyCopy(text);
+        }
+        announceCopy(copied);
+        setTimeout(function () {
+          window.open('https://line.me/R/ti/p/@008osftp', '_blank', 'noopener');
+        }, 320);
+      });
+    })();
+
+    // 3. 滾動進場柔和揭示
+    (function initReveal() {
+      var els = document.querySelectorAll('.rv');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            en.target.classList.add('in');
+            io.unobserve(en.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
